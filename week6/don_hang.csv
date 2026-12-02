@@ -1,0 +1,31 @@
+ma_don,thanh_pho,danh_muc,san_pham,so_luong,don_gia,thanh_toan
+DH001,Hà Nội,Đồ dùng,Bút bi,5,5000,Thẻ
+DH002,Đà Nẵng,Điện tử,Bàn phím,1,450000,Thẻ
+DH003,TP.HCM,Sách,Sách Python,1,120000,Chuyển khoản
+DH004,Cần Thơ,Sách,Truyện tranh,20,25000,Tiền mặt
+DH005,,Điện tử,Tai nghe,1,350000,Tiền mặt
+DH006,Cần Thơ,Điện tử,Bàn phím,1,450000,Chuyển khoản
+DH007,TP.HCM,Đồ dùng,Vở 200 trang,,18000,Thẻ
+DH008,Cần Thơ,Điện tử,Cáp sạc,20,60000,Tiền mặt
+DH009,Hà Nội,Điện tử,Chuột,3,180000,Chuyển khoản
+DH010,Cần Thơ,Điện tử,Bàn phím,2,450000,
+DH011,Cần Thơ,Sách,Từ điển,3,150000,Tiền mặt
+DH012,Cần Thơ,Sách,Từ điển,2,150000,Thẻ
+DH012,Cần Thơ,Sách,Từ điển,2,150000,Thẻ
+DH013,Đà Nẵng,Điện tử,Tai nghe,3,350000,Tiền mặt
+DH014,TP.HCM,Sách,Từ điển,3,150000,
+DH015,Hà Nội,Điện tử,Bàn phím,2,450000,Tiền mặt
+DH016,Hà Nội,Đồ dùng,Hộp bút,5,45000,Thẻ
+DH017,Hà Nội,Sách,Sách Python,1,120000,Chuyển khoản
+DH018,,Điện tử,Tai nghe,2,350000,Thẻ
+DH019,TP.HCM,Đồ dùng,Bút bi,5,5000,Thẻ
+DH020,Cần Thơ,Đồ dùng,Balo,2,250000,Chuyển khoản
+DH021,Cần Thơ,Đồ dùng,Balo,,250000,Tiền mặt
+DH022,Cần Thơ,Đồ dùng,Balo,3,250000,Chuyển khoản
+DH023,Đà Nẵng,Đồ dùng,Balo,2,250000,
+DH024,Hà Nội,Đồ dùng,Balo,3,250000,Tiền mặt
+DH023,Đà Nẵng,Đồ dùng,Balo,2,250000,
+DH025,TP.HCM,Điện tử,Chuột,3,180000,Tiền mặt
+DH026,TP.HCM,Sách,Sách Python,3,120000,Chuyển khoản
+DH027,Đà Nẵng,Sách,Truyện tranh,20,25000,Thẻ
+DH028,Cần Thơ,Điện tử,Bàn phím,3,450000,Thẻ
